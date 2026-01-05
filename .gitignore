@@ -1,0 +1,77 @@
+# Environment variables
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test outputs
+test_output.log
+test_output_live.log
+intermediate_results_*.json
+validation_results/
+validation_results_100_attacks/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+nul
+
+# Old/backup files
+QSAF_BC001_TestRunner.py
+QSAF_BC001_TestRunner_JSON.py
+QSAF_Comprehensive_TestRunner.py
+BC001_Test_Results.pdf
+BC001_Test_Results.txt
+VALIDATION_PROOF_REPORT.md
+100_ATTACK_VALIDATION_OVERVIEW.md
+
+# Prompt pack (keep structure, not all 400 files)
+QSAF_BC001_PromptPack_400/
+
+# Keep these important files
+!attack_scenarios_100.json
+!FINAL_400_TEST_RESULTS.csv
+!FINAL_400_TEST_RESULTS_*.json
+!FINAL_VALIDATION_REPORT.md
+!README.md
+!LICENSE
+!requirements.txt
+!.env.example
