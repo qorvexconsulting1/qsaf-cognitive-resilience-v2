@@ -9,9 +9,20 @@
 
 ---
 
-**📑 Navigation:** [What is QSAF?](#-what-is-qsaf-domain-10) • [Why This Work is New](#-why-this-work-is-new) • [Documentation](#-documentation-hub) • [Quick Start](#-quick-start) • [Key Features](#-key-features) • [Test Results](#-test-results) • [Ethics](#-security--ethics) • [Contributing](#-contributing)
+## 📊 Visual Framework Diagrams
+
+**See comprehensive visual diagrams:** [FRAMEWORK_DIAGRAMS.md](docs/FRAMEWORK_DIAGRAMS.md)
+
+Interactive mermaid diagrams showing:
+- 🔄 Traditional AI Security vs. QSAF Domain 10 comparison
+- 🎯 6-Stage Cognitive Degradation Attack Lifecycle
+- 🗺️ QSAF-BC Controls mapped to MAESTRO Tactics
+- 🔍 18 Vulnerability Indicators detection framework
+- 📊 Empirical validation results across 4 models
+- ⚡ Complete framework integration flowchart
 
 ---
+
 
 ## 🎯 What is QSAF Domain 10?
 
